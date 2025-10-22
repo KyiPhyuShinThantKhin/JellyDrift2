@@ -1,0 +1,117 @@
+body{
+    background: linear-gradient(100deg, rgb(1, 1, 31), rgb(56, 13, 89) 80%) !important;
+}
+
+nav{
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+    opacity: 70%;
+    margin: 30px;
+    padding: 20px !important;
+    border-radius: 50px;
+    border: 1px solid   rgb(208, 126, 244) !important;
+    box-shadow: 0 9px 52px 0 rgb(118, 80, 137) ;
+    display: flex;
+}
+a{
+    color: rgb(211, 115, 252) !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+
+.logo{
+    margin-right: 10px;
+    height: 50px;
+    border-radius: 40%;
+    box-shadow: 0 2px 22px 0 rgb(129, 73, 157)!important;
+    border: 1px solid  rgb(208, 126, 244) !important;
+}
+
+
+.btn-dark{
+    color: rgb(167, 92, 190)  !important;
+    background-color: rgb(23, 6, 57) !important;
+}
+
+.bg-dark{
+    margin: 25px;
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+    border-radius: 40px;
+    box-shadow: 0 9px 52px 0 rgb(118, 80, 137) ;
+    display: flex;
+    opacity: 70%;
+    padding: 0;
+    border: 1px solid   rgb(208, 126, 244) !important;
+}
+ p{
+    font-family:  Georgia, Times, 'Times New Roman', serif !important;
+    color: rgb(211, 115, 252)!important;
+}
+
+.footerText
+{
+    font-family:  Georgia, Times, 'Times New Roman', serif !important;
+    color: rgb(211, 115, 252)!important;  
+}
+h5, h2{
+   font-family:  Georgia, Times, 'Times New Roman', serif !important;
+    color: rgb(211, 115, 252)!important;
+    opacity: 80%;
+} 
+
+
+i{
+    color: rgb(211, 115, 252)!important;
+    box-shadow: 0 9px 52px 0 rgb(215, 146, 249) ;
+}
+
+i:hover, a:hover{
+    color: rgb(255, 255, 253)!important;
+}
+
+h1{
+    text-align: center;
+    font-family:  Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-top: 50%;
+    opacity: 80%;
+    color: rgb(211, 115, 252)!important;
+    text-shadow: 0 9px 52px 0 rgb(230, 204, 243)!important;
+}
+
+
+.container{
+    position: relative;
+}
+
+.aboutjelly{
+    height: 600px;
+    border-radius: 50%;
+    border: 1px solid  rgb(208, 126, 244) !important;
+    box-shadow: 0 9px 52px 0 rgb(119, 84, 137) ;
+}
+
+.jellyTextbox{
+    position: absolute;
+    background-color: rgb(208, 126, 244)!important;
+    border: 1px solid   rgb(208, 126, 244) !important;
+    border-radius: 50px;
+    padding: 20px;
+    left: 45%!important;
+    top: 90%;  /*use the structure from line 73-90 to achieve overlapping effect, use position relative and absolute, you can also refer to z-index in web exercise */
+    box-shadow: 0 9px 52px 0 rgb(119, 84, 137) ;
+   
+}
+h4{
+    color: black !important;
+    font-family:  Georgia, Times, 'Times New Roman', serif !important;
+}
+
+.btn-dark{
+    position: absolute;
+    right: 50%;
+    top: 98%;
+    box-shadow: 0 9px 42px 0 rgb(119, 84, 137) ;
+    border: 1px solid rgb(208, 126, 244) !important;
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+    color:  rgb(208, 126, 244)!important;
+}

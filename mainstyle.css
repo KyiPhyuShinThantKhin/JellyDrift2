@@ -1,0 +1,105 @@
+/**{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}*/
+
+body{
+    background: linear-gradient(100deg, rgb(1, 1, 31), rgb(56, 13, 89) 80%) !important;
+}
+nav{
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+    opacity: 70%;
+    margin: 30px;
+    padding: 20px !important;
+    border-radius: 50px;
+    box-shadow: 0 9px 52px 0 rgb(118, 80, 137) ;
+    display: flex;
+    border: 1px solid   rgb(208, 126, 244) !important;
+}
+a{
+    color: rgb(211, 115, 252) !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+input{
+    opacity: 50%;
+}
+
+.bg-img{
+    background: url(../Images/jellybg.jpeg);
+   opacity: 80px!important;
+   box-shadow: 0 2px 52px 0 rgb(162, 93, 197)!important;
+   border-top: 2px solid  rgb(208, 126, 244) !important;
+   border-bottom: 2px solid  rgb(208, 126, 244) !important;
+   margin: 40px;
+   border-radius: 40px;
+}
+
+h1{
+    text-align: center;
+    font-family:  Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-top: 50%;
+    opacity: 100%;
+    color: rgb(217, 164, 239)!important;
+    text-shadow: 0 9px 52px 0 rgb(230, 204, 243)!important;
+    padding: 5%;
+}
+h5, h3{
+    padding-top: 20px;
+    text-align: center !important;
+    font-family:  Georgia, Times, 'Times New Roman', serif !important;
+    color: rgb(211, 115, 252)!important;
+    position: top;
+     opacity: 80%;
+}
+
+.logo{
+    margin-right: 10px;
+    height: 50px;
+    border-radius: 40%;
+    box-shadow: 0 2px 22px 0 rgb(129, 73, 157)!important;
+    border: 1px solid  rgb(208, 126, 244) !important;
+}
+
+button{
+   color: rgb(167, 92, 190)  !important;
+   background-color: rgb(114, 31, 176) !important;
+   opacity: 10px !important;
+   border: 1px solid  rgb(208, 126, 244) !important;
+   box-shadow: 0 2px 32px 0 rgb(169, 94, 207)!important;
+
+}
+
+
+.btn-dark{
+    border: 1px solid   rgb(208, 126, 244) !important;
+    color: rgb(217, 143, 239)  !important;
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+}
+
+.bg-dark{
+    margin: 25px;
+    background: linear-gradient(80deg, rgb(40, 26, 68), rgb(149, 35, 215) 100%) !important;
+    border-radius: 40px;
+    box-shadow: 0 9px 52px 0 rgb(118, 80, 137) ;
+    display: flex;
+    opacity: 70%;
+    padding: 0;
+    border: 1px solid   rgb(208, 126, 244) !important;
+}
+h4, p{
+    font-family:  Georgia, Times, 'Times New Roman', serif !important;
+    color: rgb(211, 115, 252)!important;
+}
+
+i{
+    color: rgb(211, 115, 252)!important;
+    box-shadow: 0 9px 52px 0 rgb(215, 146, 249) ;
+}
+
+i:hover, a:hover{
+    color: rgb(255, 255, 253)!important;
+}
+
